@@ -5,7 +5,6 @@
 </p>
 
 <p align="center">
-  <a href="<UI-LINK>"><b>Live demo</b></a> ·
   <a href="docs/Capstone_Report_CPG139.pdf">Report</a> ·
   <a href="docs/Poster_CPG139.pdf">Poster</a> ·
   <a href="notebooks/XAI_Witness_Judge_Link_Prediction.ipynb">Notebook</a> ·
@@ -204,8 +203,6 @@ These AUCs come from a separate ablation run.
 ## The demo app
 
 A presentation-style web app that runs the real model in front of you. Nothing is precomputed: it trains, explains and tests live.
-
-**Live:** [<UI-LINK>](<UI-LINK>)
 
 It walks through six steps (use the ← → arrow keys):
 
