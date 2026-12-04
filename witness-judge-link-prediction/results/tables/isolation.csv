@@ -1,0 +1,46 @@
+,dataset,model,perturbation,max |Δp|,mean |Δp|,pairs changed,pairs,% outputs changed
+0,Karate,Witness–Judge (proposed),delete,0.0,0.0,0,24,0.0
+1,Karate,Witness–Judge (proposed),rewire,0.0,0.0,0,24,0.0
+2,Karate,Witness–Judge (proposed),inject,0.0,0.0,0,24,0.0
+3,Karate,soft mask (no hard gate),delete,0.5990691184997559,0.21479614078998566,21,24,87.5
+4,Karate,soft mask (no hard gate),rewire,0.2219352126121521,0.07518196105957031,21,24,87.5
+5,Karate,soft mask (no hard gate),inject,0.47907277941703796,0.21528714895248413,21,24,87.5
+6,Karate,leaky labels,delete,0.5764139890670776,0.18151669204235077,21,24,87.5
+7,Karate,leaky labels,rewire,0.22057902812957764,0.069116972386837,21,24,87.5
+8,Karate,leaky labels,inject,0.23629385232925415,0.0723549947142601,21,24,87.5
+9,Dolphins,Witness–Judge (proposed),delete,0.0,0.0,0,48,0.0
+10,Dolphins,Witness–Judge (proposed),rewire,0.0,0.0,0,48,0.0
+11,Dolphins,Witness–Judge (proposed),inject,0.0,0.0,0,48,0.0
+12,Dolphins,soft mask (no hard gate),delete,0.23790177702903748,0.07702884078025818,48,48,100.0
+13,Dolphins,soft mask (no hard gate),rewire,0.2802134156227112,0.10548075288534164,48,48,100.0
+14,Dolphins,soft mask (no hard gate),inject,0.2546047270298004,0.07774446159601212,48,48,100.0
+15,Dolphins,leaky labels,delete,0.23562796413898468,0.05007109045982361,48,48,100.0
+16,Dolphins,leaky labels,rewire,0.27537691593170166,0.045147597789764404,48,48,100.0
+17,Dolphins,leaky labels,inject,0.2550332546234131,0.0642230287194252,48,48,100.0
+18,Football,Witness–Judge (proposed),delete,0.0,0.0,0,184,0.0
+19,Football,Witness–Judge (proposed),rewire,0.0,0.0,0,184,0.0
+20,Football,Witness–Judge (proposed),inject,0.0,0.0,0,184,0.0
+21,Football,soft mask (no hard gate),delete,0.9406092762947083,0.6103410124778748,184,184,100.0
+22,Football,soft mask (no hard gate),rewire,0.7468975186347961,0.16838286817073822,184,184,100.0
+23,Football,soft mask (no hard gate),inject,0.8846291303634644,0.22292841970920563,184,184,100.0
+24,Football,leaky labels,delete,0.8964118957519531,0.6068840622901917,184,184,100.0
+25,Football,leaky labels,rewire,0.7805556058883667,0.09444181621074677,184,184,100.0
+26,Football,leaky labels,inject,0.6309241056442261,0.1351509988307953,184,184,100.0
+27,Polbooks,Witness–Judge (proposed),delete,0.0,0.0,0,132,0.0
+28,Polbooks,Witness–Judge (proposed),rewire,0.0,0.0,0,132,0.0
+29,Polbooks,Witness–Judge (proposed),inject,0.0,0.0,0,132,0.0
+30,Polbooks,soft mask (no hard gate),delete,0.6810308694839478,0.22702066600322723,132,132,100.0
+31,Polbooks,soft mask (no hard gate),rewire,0.6008592247962952,0.20896071195602417,132,132,100.0
+32,Polbooks,soft mask (no hard gate),inject,0.9252822399139404,0.33416125178337097,132,132,100.0
+33,Polbooks,leaky labels,delete,0.838668167591095,0.26866835355758667,132,132,100.0
+34,Polbooks,leaky labels,rewire,0.6743391156196594,0.1502123773097992,132,132,100.0
+35,Polbooks,leaky labels,inject,0.7728132605552673,0.22391411662101746,132,132,100.0
+36,Jazz,Witness–Judge (proposed),delete,0.0,0.0,0,822,0.0
+37,Jazz,Witness–Judge (proposed),rewire,0.0,0.0,0,822,0.0
+38,Jazz,Witness–Judge (proposed),inject,0.0,0.0,0,822,0.0
+39,Jazz,soft mask (no hard gate),delete,0.9916253685951233,0.2173295021057129,822,822,100.0
+40,Jazz,soft mask (no hard gate),rewire,0.9412381649017334,0.2788257896900177,822,822,100.0
+41,Jazz,soft mask (no hard gate),inject,0.836563766002655,0.12894649803638458,822,822,100.0
+42,Jazz,leaky labels,delete,0.9890334010124207,0.43547165393829346,822,822,100.0
+43,Jazz,leaky labels,rewire,0.9332107901573181,0.30282700061798096,822,822,100.0
+44,Jazz,leaky labels,inject,0.9849780797958374,0.20910584926605225,822,822,100.0
