@@ -314,4 +314,4 @@ Mentored by **Dr. Sumit Kumar**, CSED, TIET Patiala. Thank you for the guidance 
 
 Built on ideas from GNNExplainer (Ying et al., 2019), SEAL (Zhang & Chen, 2018) and Gumbel-Softmax (Jang et al., 2017).
 
-MIT licensed. See [LICENSE](LICENSE).
+MIT licensed.
